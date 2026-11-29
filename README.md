@@ -8,7 +8,7 @@
 
 ###
 
-<img align="right" height="200" src="https://i.imgur.com/CzqGmco.jpeg"  />
+<img align="right" height="150" src="https://i.imgur.com/CzqGmco.jpeg"  />
 
 ###
 
@@ -18,7 +18,6 @@
     <li>Learning Forge, but I intend to migrate to NeoForge.</li>
     <li>My codes will probably be chaotic and inefficient, but I'm learning, have mercy on me.</li>
   </ul>
-  Oh, and I also have a Twitch channel where every now and then I do some streams playing games with my friends while speaking my native language (Portuguese).
 </p>
 
 ###
@@ -26,6 +25,9 @@
 <h2 align="left">📌 Public Projects</h2>
 
 ###
+
+<a href="https://www.curseforge.com/members/kamkeyke"><img src="https://modfolio.creeperkatze.dev/curseforge/user/102887148/downloads" alt="KamKeyke" /></a>
+<a href="https://modrinth.com/user/KamKeyke"><img src="https://modfolio.creeperkatze.dev/modrinth/user/KamKeyke/downloads" alt="KamKeyke" /></a>
 
 <p align="left">
   <ul>
@@ -55,8 +57,12 @@
 
 <div align="center">
   <a href="https://ko-fi.com/kamkeyke" target="_blank">
-    <img src="https://i.imgur.com/rrKrrZL.png" width="45" height="45" alt="ko-fi logo"  />
+    <img src="https://i.imgur.com/rrKrrZL.png" height="45" alt="ko-fi logo"  />
   </a>
+  <a href="https://discord.com/users/366300225343586325" target="_blank">
+    <img height="45" src="https://cdn.simpleicons.org/discord"/>
+  </a>
+  <!--
   <a href="https://linktr.ee/kamkeyke" target="_blank">
     <img src="https://i.imgur.com/O2g1wMb.png" width="45" height="45" alt="linktree logo"  />
   </a>
@@ -69,6 +75,7 @@
   <a href="https://modrinth.com/user/KamKeyke" target="_blank">
     <img src="https://i.imgur.com/UOvNQXi.png" width="45" height="45" alt="twitch logo"  />
   </a>
+  -->
 </div>
 
 ###
